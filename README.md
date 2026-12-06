@@ -4,7 +4,7 @@ and this is my personal website. Welcome!
 
 ## Professionally,
 
-I am finishing up my M.S. in computational linguistics at the University of Washington, under the advisement by [Amandalynne Paullada](https://www.amandalynne.pw/index.html) and [Shane Steinert-Threlkeld](https://www.shane.st/). My master's thesis seeks to describe how text heuristic filters for LLM pretraining affect different English regional dialects and genres in pursuit of "quality". 
+I am finishing up my M.S. in computational linguistics at the University of Washington, under the advisement by [Amandalynne Paullada](https://www.amandalynne.pw/index.html) and [Shane Steinert-Threlkeld](https://www.shane.st/). My master's thesis seeks to describe how variation in English (e.g., regional dialects and genres/registers) gets reshaped by LLM pretraining data curation, as the notion of "quality" is situated in the greater history of machine learning.
 
 
 
